@@ -122,7 +122,7 @@ class NLIRelationScorer:
 
     def __init__(
         self,
-        model_name: str = "roberta-large-mnli",
+        model_name: str = "cross-encoder/nli-deberta-v3-large",
         threshold: float = 0.5,
         device: str = "auto",
         batch_size: int = 16,
@@ -231,8 +231,8 @@ class NLIRelationScorer:
                 ba_scores = entailment_scores[offset + n: offset + 2 * n]
                 offset += 2 * n
 
-                score_ab = max(ab_scores)
-                score_ba = max(ba_scores)
+                score_ab = sum(ab_scores) / len(ab_scores)
+                score_ba = sum(ba_scores) / len(ba_scores)
                 best = max(score_ab, score_ba)
                 all_scores[relation_type] = round(best, 6)
                 best_directions[relation_type] = "A->B" if score_ab >= score_ba else "B->A"
@@ -328,7 +328,7 @@ class NLIRelationScorer:
                 ab      = entailment_scores[offset:     offset + n]
                 ba      = entailment_scores[offset + n: offset + 2 * n]
                 offset += 2 * n
-                scores[space] = round(max(max(ab), max(ba)), 6)
+                scores[space] = round(max(sum(ab) / len(ab), sum(ba) / len(ba)), 6)
             best = max(scores, key=lambda k: scores[k])
             results.append({
                 "th_space":            best,
@@ -420,7 +420,7 @@ class NLIRelationScorer:
         obj: str,
         templates: list[str],
     ) -> tuple[float, float]:
-        """Return (max_score_A_to_B, max_score_B_to_A) over all templates."""
+        """Return (mean_score_A_to_B, mean_score_B_to_A) over all templates."""
         scores_ab = [
             self._score_hypothesis(premise, tmpl.format(subj=subj, obj=obj))
             for tmpl in templates
@@ -429,7 +429,7 @@ class NLIRelationScorer:
             self._score_hypothesis(premise, tmpl.format(subj=obj, obj=subj))
             for tmpl in templates
         ]
-        return max(scores_ab), max(scores_ba)
+        return sum(scores_ab) / len(scores_ab), sum(scores_ba) / len(scores_ba)
 
     @staticmethod
     def _resolve_device(device: str) -> str:

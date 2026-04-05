@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import importlib
 
-from src.analysis import descriptives, methodology, rq1, rq2, rq3, rq_extended
+from src.analysis import descriptives, methodology, rq1, rq2, rq3, rq_extended, spaces
 
 
 def _require_plot_dependencies() -> None:
@@ -30,6 +30,7 @@ def run() -> None:
     rq2.run()
     rq3.run()
     rq_extended.run()
+    spaces.run()
 
 
 if __name__ == "__main__":

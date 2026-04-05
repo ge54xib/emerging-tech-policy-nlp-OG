@@ -386,9 +386,7 @@ def _fig12_relation_temporal() -> None:
 # ---------------------------------------------------------------------------
 def run() -> None:
     """Generate all extended figures and companion CSVs."""
-    _fig7_space_evolution()
     _fig8_country_trajectories()
-    _fig12_relation_temporal()
 
 
 if __name__ == "__main__":

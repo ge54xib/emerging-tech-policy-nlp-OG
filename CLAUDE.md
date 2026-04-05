@@ -133,14 +133,17 @@ src/
     step0_preprocess.py         # Adobe PDF Services → structured text
     step1_ner.py                # Flair NER → entities_ner.jsonl
     step2_classify.py           # Manual labels → entities_classified.jsonl
-    step3_cooccurrence.py       # Paragraph co-occurrence → relations
+    step3_cooccurrence.py       # Paragraph co-occurrence → relations + NLI scoring
+    nli_relation_extraction.py  # NLI scorer (roberta-large-mnli, fp16, batch inference)
   analysis/
+    _helpers.py                 # Shared utilities: thesis_style(), write_json(), utc_now_iso()
     descriptives.py             # Corpus overview stats and figures
     methodology.py              # Methodology summary JSON
     rq1.py                      # RQ1: actor prominence, helix shares, HBI
-    rq2.py                      # RQ2: helix pair relations + TH space emphasis (NLI-based)
+    rq2.py                      # RQ2: helix pair relations + TH space emphasis (static mapping)
     rq3.py                      # RQ3: QH system type classification per country
-    rq_extended.py              # Supplementary figures (country trajectories, temporal relations)
+    rq_extended.py              # Supplementary figures (country trajectories)
+    spaces.py                   # Supplementary: NLI-predicted TH space distribution
     run_deliverables.py         # Runs all analyses in sequence
 data/
   raw/                          # Input PDFs (gitignored)
@@ -149,8 +152,13 @@ data/
     step1/entities_ner.jsonl
     step2/entities_classified.jsonl
     step2/manual_classification_labels.json  # The human annotation file
-    step3/                      # Relations and co-occurrence data
-outputs/                        # Thesis-ready figures, CSVs, and JSON
+    step3/                      # Relations, co-occurrence, paragraphs
+outputs/
+  rq1/                          # RQ1 figures, CSV, JSON
+  rq2/                          # RQ2 figures, CSV
+  rq3/                          # RQ3 figures, CSV, JSON
+  spaces/                       # NLI space figures (supplementary)
+  descriptives/                 # Corpus overview figures
 configs/                        # Page exclusion templates
 ```
 
@@ -162,6 +170,9 @@ configs/                        # Page exclusion templates
 - `PREPROCESS_EXCLUDE_PAGES_BY_COUNTRY` — country-level exclusions, format: `AUS:1,2;FIN:3`
 - `PREPROCESS_EXCLUDE_PAGES_BY_DOC` — document-level exclusions (exact doc stem)
 - `PREPROCESS_EXCLUDE_PAGES_BY_DOC_FILE` — path to line-wise doc exclusion file
+- `NLI_MODEL_NAME` — HuggingFace model for NLI (default: `roberta-large-mnli`)
+- `NLI_THRESHOLD` — minimum entailment confidence to assign a relation (default: `0.5`)
+- `NLI_BATCH_SIZE` — NLI batch size (default: `128` on GPU, reduce if OOM)
 
 All page numbers are **1-based** in config; the code converts to 0-based internally.
 
@@ -183,13 +194,27 @@ Non-entity statuses (filtered from analysis): `historical_individual`, `ner_erro
 
 File naming: `<COUNTRY_CODE>_<YEAR>_<Title>.pdf`
 
-Countries: AUS, CAN, CZE, DK, ESP, FIN, FRA, GER, IR, ITA, JPN, KOR, NLD, ROU, SVN, UK, USA
+23 documents across 16 countries. Country codes: AUS, CAN, CZE, DNK, ESP, FIN, FRA, GBR, GER, IRL, ITA, JPN, KOR, NLD, SVN, USA
+
+## NLI Relation & Space Extraction (Step 3)
+
+Step 3 uses zero-shot NLI (`roberta-large-mnli`, fp16 on CUDA) to classify:
+- **Relation type** between each co-occurring helix pair (5 types × 4 templates × 2 directions = 40 calls/pair)
+- **TH space** for each pair (4 spaces × 4 templates × 2 directions = 32 calls/pair)
+
+NLI premise uses a **±1 sentence window** (sentence containing the pair + 1 before + 1 after) for richer context.
+
+**Important:** `th_space` (NLI-predicted) in `cooccurrence.jsonl` is **supplementary only**. RQ2 and RQ3 use the **static helix-pair → space mapping** (`TH_SPACE_MAP` in `rq2.py`), which is theoretically grounded. NLI space predictions show strong `knowledge_space` bias (model artifact) and should be interpreted cautiously. A `th_space_confidence ≥ 0.5` filter is applied in `spaces.py`.
+
+For GPU acceleration on RunPod: `NLI_BATCH_SIZE=128 python run.py pipeline --step 3`
 
 ## Key Notes
 
-- `data/` is gitignored — PDFs and all processed data are not tracked
+- `data/raw/` is gitignored (PDFs); `data/processed/` is tracked in git (~67 MB total)
 - Python 3.10+ required (tested on 3.11)
 - Step 1 uses `flair/ner-english-large` — GPU recommended; uses `FLAIR_NER_BATCH_SIZE=32`
 - Step 2 will raise `FileNotFoundError` on first run intentionally — this is expected; fill the seed file
 - `src/config.py` auto-creates all output directories on import
 - `MAX_DOC_CHARS = 300_000` caps document text length for NER
+- All figures use `thesis_style()` from `src/analysis/_helpers.py` — Times New Roman, 11pt, 300 DPI
+- GitHub repo: `https://github.com/ge54xib/emerging-tech-policy-nlp`

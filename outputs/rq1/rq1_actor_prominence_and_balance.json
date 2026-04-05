@@ -1,7 +1,7 @@
 {
   "id": "rq1_actor_prominence_and_balance",
   "title": "RQ1 Actor Prominence and Helix Balance by Country",
-  "generated_utc": "2026-04-05T19:43:53.065037+00:00",
+  "generated_utc": "2026-04-05T21:57:44.263971+00:00",
   "helix_values": [
     "government",
     "industry",
@@ -14,7 +14,7 @@
     {
       "country": "USA",
       "total_mentions": 151,
-      "total_paragraphs": 0,
+      "total_paragraphs": 156,
       "helix_balance_index": 0.275486667834137,
       "shares": {
         "government": 0.8807947019867549,
@@ -24,11 +24,11 @@
         "intermediary": 0.09271523178807947
       },
       "densities_per_paragraph": {
-        "government": 0.0,
-        "industry": 0.0,
-        "academia": 0.0,
+        "government": 0.8525641025641025,
+        "industry": 0.00641025641025641,
+        "academia": 0.019230769230769232,
         "civil_society": 0.0,
-        "intermediary": 0.0
+        "intermediary": 0.08974358974358974
       }
     },
     {

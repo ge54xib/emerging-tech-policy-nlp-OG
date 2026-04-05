@@ -1,6 +1,6 @@
 {
   "title": "Methodology Summary",
-  "generated_utc": "2026-04-05T19:43:52.833778+00:00",
+  "generated_utc": "2026-04-05T21:57:44.036104+00:00",
   "inputs": {
     "step1_ner": "/Users/luisvering/Library/CloudStorage/OneDrive-TUM/Master Thesis/Analysis/master-thesis-nli-relation-extraction/data/processed/step1/entities_ner.jsonl",
     "step2_labels": "/Users/luisvering/Library/CloudStorage/OneDrive-TUM/Master Thesis/Analysis/master-thesis-nli-relation-extraction/data/processed/step2/manual_classification_labels.json",
@@ -37,13 +37,14 @@
     }
   },
   "step3_cooccurrence": {
-    "rows": 8424,
+    "rows": 9632,
     "country_counts": {
-      "SVN": 2231,
+      "SVN": 2784,
       "IRL": 1575,
       "GER": 1089,
       "NLD": 669,
       "KOR": 665,
+      "USA": 655,
       "CZE": 431,
       "FIN": 355,
       "ITA": 316,
@@ -58,39 +59,39 @@
     "top_helix_pairs": [
       {
         "pair": "government–government",
-        "count": 2552
+        "count": 3415
       },
       {
         "pair": "academia–government",
-        "count": 1674
+        "count": 1725
       },
       {
         "pair": "academia–academia",
-        "count": 1575
+        "count": 1592
       },
       {
         "pair": "government–intermediary",
-        "count": 559
+        "count": 669
       },
       {
         "pair": "industry–industry",
-        "count": 439
+        "count": 456
       },
       {
         "pair": "academia–industry",
-        "count": 422
+        "count": 449
       },
       {
         "pair": "academia–intermediary",
-        "count": 333
+        "count": 358
       },
       {
         "pair": "government–industry",
-        "count": 286
+        "count": 305
       },
       {
         "pair": "intermediary–intermediary",
-        "count": 208
+        "count": 236
       },
       {
         "pair": "civil_society–government",
@@ -98,15 +99,15 @@
       },
       {
         "pair": "industry–intermediary",
-        "count": 87
+        "count": 127
       },
       {
         "pair": "civil_society–intermediary",
-        "count": 76
+        "count": 80
       },
       {
         "pair": "academia–civil_society",
-        "count": 36
+        "count": 39
       },
       {
         "pair": "civil_society–civil_society",
@@ -114,7 +115,7 @@
       },
       {
         "pair": "civil_society–industry",
-        "count": 11
+        "count": 15
       }
     ]
   }

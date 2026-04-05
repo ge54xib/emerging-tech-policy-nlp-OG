@@ -183,7 +183,7 @@ FILE_PARAGRAPHS = STEP3_DIR / "paragraphs.jsonl"
 FILE_ALIGNMENT = STEP3_DIR / "paragraph_actor_alignment.jsonl"
 FILE_COOCCURRENCE = STEP3_DIR / "cooccurrence.jsonl"
 
-NLI_MODEL_NAME = os.getenv("NLI_MODEL_NAME", "textattack/roberta-base-MNLI")
+NLI_MODEL_NAME = os.getenv("NLI_MODEL_NAME", "cross-encoder/nli-deberta-v3-large")
 NLI_THRESHOLD  = float(os.getenv("NLI_THRESHOLD", "0.5"))
 NLI_BATCH_SIZE = int(os.getenv("NLI_BATCH_SIZE", "16"))
 
@@ -198,6 +198,7 @@ ANALYSIS_DESCRIPTIVES_DIR = ANALYSIS_DIR / "descriptives"
 ANALYSIS_RQ1_DIR = ANALYSIS_DIR / "rq1"
 ANALYSIS_RQ2_DIR = ANALYSIS_DIR / "rq2"
 ANALYSIS_RQ3_DIR = ANALYSIS_DIR / "rq3"
+ANALYSIS_SPACES_DIR = ANALYSIS_DIR / "spaces"
 
 ANALYSIS_RQ1_PATH = ANALYSIS_RQ1_DIR / "rq1_actor_prominence_and_balance.json"
 ANALYSIS_RQ1_FIGURE_PATH = ANALYSIS_RQ1_DIR / "rq1_actor_prominence_and_balance.png"
@@ -217,6 +218,16 @@ ANALYSIS_RQ3_SUMMARY_FIGURE_PATH = ANALYSIS_RQ3_DIR / "rq3_profiles_summary.png"
 ANALYSIS_RQ3_CSV_PATH = ANALYSIS_RQ3_DIR / "rq3_table.csv"
 ANALYSIS_RQ3_REASONING_FIGURE_PATH = ANALYSIS_RQ3_DIR / "rq3_classification_reasoning.png"
 ANALYSIS_RQ3_COUNTRY_TRAJECTORIES_PATH = ANALYSIS_RQ3_DIR / "rq3_country_trajectories.png"
+
+ANALYSIS_SPACES_COUNTRY_HEATMAP_PNG      = ANALYSIS_SPACES_DIR / "spaces_by_country_heatmap.png"
+ANALYSIS_SPACES_GLOBAL_PNG               = ANALYSIS_SPACES_DIR / "spaces_global_counts.png"
+ANALYSIS_SPACES_STACKED_PNG              = ANALYSIS_SPACES_DIR / "spaces_by_country_stacked.png"
+ANALYSIS_SPACES_RELATION_MATRIX_PNG      = ANALYSIS_SPACES_DIR / "spaces_relation_matrix.png"
+ANALYSIS_SPACES_CONFIDENCE_PNG           = ANALYSIS_SPACES_DIR / "spaces_confidence.png"
+ANALYSIS_SPACES_HELIX_BUBBLE_PATH        = ANALYSIS_SPACES_DIR / "spaces_space_by_helix_pair.png"
+ANALYSIS_SPACES_HELIX_BUBBLE_ONLY_PATH   = ANALYSIS_SPACES_DIR / "spaces_space_by_helix_pair_bubble_only.png"
+ANALYSIS_SPACES_CSV                      = ANALYSIS_SPACES_DIR / "spaces_table.csv"
+ANALYSIS_SPACES_JSON                     = ANALYSIS_SPACES_DIR / "spaces_summary.json"
 
 ANALYSIS_DESCRIPTIVES_CORPUS_CSV = ANALYSIS_DESCRIPTIVES_DIR / "descriptives_corpus_overview.csv"
 ANALYSIS_DESCRIPTIVES_COUNTRY_CSV = ANALYSIS_DESCRIPTIVES_DIR / "descriptives_corpus_by_country.csv"
@@ -246,6 +257,7 @@ ALL_OUTPUT_DIRS = [
     ANALYSIS_RQ1_DIR,
     ANALYSIS_RQ2_DIR,
     ANALYSIS_RQ3_DIR,
+    ANALYSIS_SPACES_DIR,
     STEP0_TEXT_DIR,
     STEP0_JSON_DIR,
     STEP0_STRUCTURED_DIR,

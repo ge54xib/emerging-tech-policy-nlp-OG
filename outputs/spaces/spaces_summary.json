@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-04-05T21:57:49.541354+00:00",
+  "total_rows": 9632,
+  "global_space_counts": {
+    "Knowledge Space": 6989,
+    "Innovation Space": 1084,
+    "Consensus Space": 293,
+    "Public Space": 1266
+  },
+  "confidence_stats": {
+    "Knowledge Space": {
+      "mean": 0.4539,
+      "median": 0.4172,
+      "n": 6989
+    },
+    "Innovation Space": {
+      "mean": 0.4237,
+      "median": 0.4175,
+      "n": 1084
+    },
+    "Consensus Space": {
+      "mean": 0.3353,
+      "median": 0.2993,
+      "n": 293
+    },
+    "Public Space": {
+      "mean": 0.408,
+      "median": 0.4075,
+      "n": 1266
+    }
+  },
+  "by_country": {
+    "AUS": {
+      "Knowledge Space": 61,
+      "Innovation Space": 13,
+      "Consensus Space": 20,
+      "Public Space": 21
+    },
+    "CAN": {
+      "Knowledge Space": 79,
+      "Innovation Space": 31,
+      "Consensus Space": 8,
+      "Public Space": 31
+    },
+    "CZE": {
+      "Knowledge Space": 218,
+      "Innovation Space": 68,
+      "Consensus Space": 15,
+      "Public Space": 130
+    },
+    "DNK": {
+      "Knowledge Space": 78,
+      "Innovation Space": 2,
+      "Consensus Space": 11,
+      "Public Space": 10
+    },
+    "ESP": {
+      "Knowledge Space": 117,
+      "Innovation Space": 41,
+      "Consensus Space": 14,
+      "Public Space": 18
+    },
+    "FIN": {
+      "Knowledge Space": 225,
+      "Innovation Space": 59,
+      "Consensus Space": 8,
+      "Public Space": 63
+    },
+    "FRA": {
+      "Knowledge Space": 76,
+      "Innovation Space": 8,
+      "Consensus Space": 0,
+      "Public Space": 15
+    },
+    "GBR": {
+      "Knowledge Space": 211,
+      "Innovation Space": 38,
+      "Consensus Space": 15,
+      "Public Space": 39
+    },
+    "GER": {
+      "Knowledge Space": 957,
+      "Innovation Space": 113,
+      "Consensus Space": 4,
+      "Public Space": 15
+    },
+    "IRL": {
+      "Knowledge Space": 1238,
+      "Innovation Space": 26,
+      "Consensus Space": 79,
+      "Public Space": 232
+    },
+    "ITA": {
+      "Knowledge Space": 174,
+      "Innovation Space": 38,
+      "Consensus Space": 21,
+      "Public Space": 83
+    },
+    "JPN": {
+      "Knowledge Space": 81,
+      "Innovation Space": 37,
+      "Consensus Space": 15,
+      "Public Space": 3
+    },
+    "KOR": {
+      "Knowledge Space": 643,
+      "Innovation Space": 22,
+      "Consensus Space": 0,
+      "Public Space": 0
+    },
+    "NLD": {
+      "Knowledge Space": 594,
+      "Innovation Space": 44,
+      "Consensus Space": 7,
+      "Public Space": 24
+    },
+    "SVN": {
+      "Knowledge Space": 1662,
+      "Innovation Space": 535,
+      "Consensus Space": 25,
+      "Public Space": 562
+    },
+    "USA": {
+      "Knowledge Space": 575,
+      "Innovation Space": 9,
+      "Consensus Space": 51,
+      "Public Space": 20
+    }
+  }
+}
