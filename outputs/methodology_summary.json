@@ -1,0 +1,121 @@
+{
+  "title": "Methodology Summary",
+  "generated_utc": "2026-04-05T19:43:52.833778+00:00",
+  "inputs": {
+    "step1_ner": "/Users/luisvering/Library/CloudStorage/OneDrive-TUM/Master Thesis/Analysis/master-thesis-nli-relation-extraction/data/processed/step1/entities_ner.jsonl",
+    "step2_labels": "/Users/luisvering/Library/CloudStorage/OneDrive-TUM/Master Thesis/Analysis/master-thesis-nli-relation-extraction/data/processed/step2/manual_classification_labels.json",
+    "step3_cooccurrence": "/Users/luisvering/Library/CloudStorage/OneDrive-TUM/Master Thesis/Analysis/master-thesis-nli-relation-extraction/data/processed/step3/cooccurrence.jsonl"
+  },
+  "step1_ner": {
+    "rows": 6285,
+    "label_counts": {
+      "ORG": 6094,
+      "PER": 191
+    },
+    "documents": 22,
+    "avg_mentions_per_doc": 285.6818181818182,
+    "avg_entities_per_doc": 124.81818181818181
+  },
+  "step2_labels": {
+    "rows": 2746,
+    "status_counts": {
+      "entity": 2190,
+      "not_specific": 286,
+      "not_actor": 199,
+      "ner_error": 44,
+      "historical_individual": 23,
+      "unclear": 3,
+      "non_entity_phrase": 1
+    },
+    "level_5_helix_counts": {
+      "government": 985,
+      "<empty>": 563,
+      "academia": 551,
+      "intermediary": 341,
+      "industry": 248,
+      "civil_society": 58
+    }
+  },
+  "step3_cooccurrence": {
+    "rows": 8424,
+    "country_counts": {
+      "SVN": 2231,
+      "IRL": 1575,
+      "GER": 1089,
+      "NLD": 669,
+      "KOR": 665,
+      "CZE": 431,
+      "FIN": 355,
+      "ITA": 316,
+      "GBR": 303,
+      "ESP": 190,
+      "CAN": 149,
+      "JPN": 136,
+      "AUS": 115,
+      "DNK": 101,
+      "FRA": 99
+    },
+    "top_helix_pairs": [
+      {
+        "pair": "government–government",
+        "count": 2552
+      },
+      {
+        "pair": "academia–government",
+        "count": 1674
+      },
+      {
+        "pair": "academia–academia",
+        "count": 1575
+      },
+      {
+        "pair": "government–intermediary",
+        "count": 559
+      },
+      {
+        "pair": "industry–industry",
+        "count": 439
+      },
+      {
+        "pair": "academia–industry",
+        "count": 422
+      },
+      {
+        "pair": "academia–intermediary",
+        "count": 333
+      },
+      {
+        "pair": "government–industry",
+        "count": 286
+      },
+      {
+        "pair": "intermediary–intermediary",
+        "count": 208
+      },
+      {
+        "pair": "civil_society–government",
+        "count": 132
+      },
+      {
+        "pair": "industry–intermediary",
+        "count": 87
+      },
+      {
+        "pair": "civil_society–intermediary",
+        "count": 76
+      },
+      {
+        "pair": "academia–civil_society",
+        "count": 36
+      },
+      {
+        "pair": "civil_society–civil_society",
+        "count": 34
+      },
+      {
+        "pair": "civil_society–industry",
+        "count": 11
+      }
+    ]
+  }
+}

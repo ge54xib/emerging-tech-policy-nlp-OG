@@ -1,0 +1,11 @@
+Helix,Count,Share,Countries_Present
+government,985,0.4512,22
+industry,248,0.1136,20
+academia,551,0.2524,21
+civil_society,58,0.0266,14
+intermediary,341,0.1562,21
+--- Global stats ---,,,
+R&D share (all entities),,0.5621,
+Non-R&D share (all entities),,0.4366,
+Multi-sphere share (all entities),,0.1562,
+Individual actor share (all entities),,0.0513,
