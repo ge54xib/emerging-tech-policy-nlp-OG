@@ -357,7 +357,7 @@ class NLIRelationScorer:
         use_fp16 = "cuda" in self._device
         self._model = AutoModelForSequenceClassification.from_pretrained(
             self.model_name,
-            torch_dtype=torch.float16 if use_fp16 else torch.float32,
+            dtype=torch.float16 if use_fp16 else torch.float32,
         )
         self._model.to(self._device)
         self._model.eval()
