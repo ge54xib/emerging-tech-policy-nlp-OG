@@ -60,44 +60,27 @@ RELATION_TEMPLATES: dict[str, list[str]] = {
 
 RELATION_TYPES = list(RELATION_TEMPLATES.keys())
 
-# ── Triple / Quadruple Helix space classification ─────────────────────────────
-# Pair-aware templates — same entailment mechanism as RELATION_TEMPLATES.
-# Each space has 4 templates with {subj}/{obj} placeholders; both A→B and B→A
-# directions are scored and the max is taken, exactly like relation scoring.
+# ── Triple / Quadruple Helix space classification (sentence-level) ────────────
+# Grounded in Ranga & Etzkowitz (2013): spaces are defined by ACTIVITY TYPE
+# expressed in a sentence, not by the specific entity pair co-occurring in it.
 #
-# Grounded in Ranga & Etzkowitz (2013):
-#   Knowledge space  — R&D and knowledge resources, avoiding duplication
-#   Innovation space — hybrid orgs, entrepreneurial actors, IP, talent, TT
-#   Consensus space  — blue-sky dialogue, governance, shared agendas
+#   Knowledge space  — R&D and knowledge resources, scientific expertise
+#   Innovation space — tech transfer, hybrid orgs, IP, commercialisation
+#   Consensus space  — policy dialogue, governance, shared agendas
 #   Public space     — civil society 4th helix (QH extension)
-SPACE_TEMPLATES: dict[str, list[str]] = {
-    "knowledge_space": [
-        "{subj} and {obj} collaborate on fundamental or applied research activities.",
-        "{subj} and {obj} are jointly engaged in R&D or scientific knowledge creation.",
-        "{subj} strengthens the research capabilities or knowledge base of {obj}.",
-        "{subj} and {obj} share scientific expertise, data, or research infrastructure.",
-    ],
-    "innovation_space": [
-        "{subj} and {obj} are involved in technology transfer or commercialisation of research.",
-        "{subj} and {obj} collaborate to develop start-ups, spin-offs, or new market applications.",
-        "{subj} facilitates the translation of {obj}'s research into intellectual property or commercial products.",
-        "{subj} and {obj} jointly operate as hybrid organizations bridging research and industry.",
-    ],
-    "consensus_space": [
-        "{subj} and {obj} coordinate on policy-making, governance, or shared strategic priorities.",
-        "{subj} and {obj} engage in multi-stakeholder dialogue to align innovation agendas.",
-        "{subj} convenes {obj} and other actors to build consensus on national innovation strategy.",
-        "{subj} and {obj} jointly set standards, regulation, or shared frameworks for the innovation system.",
-    ],
-    "public_space": [
-        "{subj} and {obj} address societal impacts, public trust, or ethical implications of technology.",
-        "{subj} and {obj} engage civil society or the general public in innovation governance.",
-        "{subj} and {obj} work to ensure workforce diversity, public benefit, or equitable access to technology.",
-        "{subj} and {obj} involve non-governmental or citizen actors in shaping the innovation ecosystem.",
-    ],
+#
+# Zero-shot text classification: sentence → "This text is about {label}."
+# No entity pair needed — classifying the sentence alone is more grounded.
+SPACE_LABELS: dict[str, str] = {
+    "knowledge_space": "research collaboration, scientific knowledge creation, and R&D activities",
+    "innovation_space": "technology transfer, commercialisation, start-ups, intellectual property, and firm formation",
+    "consensus_space": "governance, policy dialogue, regulation, and strategic consensus building",
+    "public_space": "civil society engagement, public benefit, ethics, and equitable access to technology",
 }
 
-SPACE_TYPES = list(SPACE_TEMPLATES.keys())
+SPACE_TYPES = list(SPACE_LABELS.keys())
+
+SPACE_HYPOTHESIS_TEMPLATE = "This text is about {label}."
 
 # Fallback entailment index for models with standard MNLI label order
 # (0=contradiction, 1=neutral, 2=entailment).
@@ -257,11 +240,12 @@ class NLIRelationScorer:
 
         return results
 
-    def classify_space(self, premise: str, subj: str, obj: str) -> dict:
-        """Classify the TH space of a sentence given the entity pair.
+    def classify_space(self, premise: str) -> dict:
+        """Classify the TH space of a sentence using zero-shot text classification.
 
-        Uses the same A→B / B→A max-over-templates logic as ``score_pair``,
-        applied to SPACE_TEMPLATES instead of RELATION_TEMPLATES.
+        Spaces are properties of the ACTIVITY TYPE expressed in the sentence,
+        independent of which entity pair co-occurs in it (Ranga & Etzkowitz 2013).
+        Each candidate label is scored as: "This text is about {label}."
 
         Returns a dict with keys:
           ``th_space``            – winning space name
@@ -269,9 +253,9 @@ class NLIRelationScorer:
           ``th_space_scores``     – dict mapping each space to its score
         """
         scores: dict[str, float] = {}
-        for space, templates in SPACE_TEMPLATES.items():
-            score_ab, score_ba = self._relation_score(premise, subj, obj, templates)
-            scores[space] = round(max(score_ab, score_ba), 6)
+        for space, label in SPACE_LABELS.items():
+            hypothesis = SPACE_HYPOTHESIS_TEMPLATE.format(label=label)
+            scores[space] = round(self._score_hypothesis(premise, hypothesis), 6)
         best = max(scores, key=lambda k: scores[k])
         return {
             "th_space":            best,
@@ -279,41 +263,33 @@ class NLIRelationScorer:
             "th_space_scores":     scores,
         }
 
-    def classify_spaces_batch(
-        self, items: list[tuple[str, str, str]]
-    ) -> list[dict]:
-        """Score multiple (premise, subj, obj) tuples against SPACE_TEMPLATES.
+    def classify_spaces_batch(self, sentences: list[str]) -> list[dict]:
+        """Classify TH spaces for a list of sentences (no entity pair needed).
 
-        Mirrors ``score_pairs_batch`` exactly — single batched forward pass.
+        Single batched forward pass: each sentence is scored against all
+        ``SPACE_LABELS`` using ``SPACE_HYPOTHESIS_TEMPLATE``.
 
         Parameters
         ----------
-        items:
-            List of ``(premise, subj, obj)`` tuples.
+        sentences:
+            List of sentence strings.
 
         Returns
         -------
         list[dict]
-            One result dict per input item (same order as ``classify_space``).
+            One result dict per input sentence (same order as ``classify_space``).
         """
-        if not items:
+        if not sentences:
             return []
-
-        n_spaces    = len(SPACE_TYPES)
-        n_templates = len(next(iter(SPACE_TEMPLATES.values())))
 
         all_premises:   list[str] = []
         all_hypotheses: list[str] = []
 
-        for premise, subj, obj in items:
+        for sentence in sentences:
             for space in SPACE_TYPES:
-                templates = SPACE_TEMPLATES[space]
-                for tmpl in templates:
-                    all_premises.append(premise)
-                    all_hypotheses.append(tmpl.format(subj=subj, obj=obj))
-                for tmpl in templates:
-                    all_premises.append(premise)
-                    all_hypotheses.append(tmpl.format(subj=obj, obj=subj))
+                hypothesis = SPACE_HYPOTHESIS_TEMPLATE.format(label=SPACE_LABELS[space])
+                all_premises.append(sentence)
+                all_hypotheses.append(hypothesis)
 
         entailment_scores = self._batch_entailment(
             all_premises, all_hypotheses, batch_size=self.batch_size
@@ -321,14 +297,11 @@ class NLIRelationScorer:
 
         results: list[dict] = []
         offset = 0
-        for _ in items:
+        for _ in sentences:
             scores: dict[str, float] = {}
             for space in SPACE_TYPES:
-                n       = n_templates
-                ab      = entailment_scores[offset:     offset + n]
-                ba      = entailment_scores[offset + n: offset + 2 * n]
-                offset += 2 * n
-                scores[space] = round(max(sum(ab) / len(ab), sum(ba) / len(ba)), 6)
+                scores[space] = round(entailment_scores[offset], 6)
+                offset += 1
             best = max(scores, key=lambda k: scores[k])
             results.append({
                 "th_space":            best,

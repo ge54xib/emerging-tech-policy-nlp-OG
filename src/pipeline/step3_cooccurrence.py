@@ -535,7 +535,10 @@ def run() -> None:
                     for left, right in pairs_to_score
                 ]
                 nli_results   = scorer.score_pairs_batch(nli_items)
-                space_results = scorer.classify_spaces_batch(nli_items)
+                # Space is a sentence-level property (activity type per Ranga & Etzkowitz 2013);
+                # classify the sentence once and share the result across all pairs in it.
+                space_result_for_sent = scorer.classify_space(sent_text)
+                space_results = [space_result_for_sent] * len(pairs_to_score)
 
                 for (left, right), nli_result, space_result in zip(
                     pairs_to_score, nli_results, space_results
