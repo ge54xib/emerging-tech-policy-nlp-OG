@@ -97,13 +97,26 @@ def run() -> None:
     if not config.FILE_COOCCURRENCE.exists():
         raise FileNotFoundError(f"Co-occurrence file not found: {config.FILE_COOCCURRENCE}")
 
-    all_rows = _load_jsonl_safe(config.FILE_COOCCURRENCE)
-    rows = [
-        r for r in all_rows
-        if r.get("th_space") in SPACES
-        and float(r.get("th_space_confidence") or 0) >= 0.5
-    ]
-    print(f"[INFO] {len(rows)} rows above th_space_confidence threshold (0.5)")
+    # Prefer SetFit predictions if cooccurrence_setfit.jsonl exists
+    setfit_path = config.STEP3_DIR / "cooccurrence_setfit.jsonl"
+    use_setfit = setfit_path.exists()
+    source_path = setfit_path if use_setfit else config.FILE_COOCCURRENCE
+    space_field = "th_space_setfit" if use_setfit else "th_space"
+    if use_setfit:
+        print(f"[INFO] Using SetFit space predictions from {setfit_path.name}")
+    else:
+        print("[INFO] Using NLI space predictions (run spaces_setfit.py --predict for SetFit)")
+
+    all_rows = _load_jsonl_safe(source_path)
+    if use_setfit:
+        rows = [r for r in all_rows if r.get(space_field) in SPACES]
+    else:
+        rows = [
+            r for r in all_rows
+            if r.get(space_field) in SPACES
+            and float(r.get("th_space_confidence") or 0) >= 0.5
+        ]
+    print(f"[INFO] {len(rows)} rows with valid space predictions")
     if not rows:
         raise RuntimeError("No rows with valid th_space predictions.")
 
@@ -123,7 +136,7 @@ def run() -> None:
 
     for r in rows:
         country = to_str(r.get("country", "")).strip().upper() or "UNK"
-        space = to_str(r.get("th_space", "")).strip()
+        space = to_str(r.get(space_field, "")).strip()
         relation = to_str(r.get("relation_type", "no_explicit_relation")).strip() or "no_explicit_relation"
         conf = r.get("th_space_confidence")
         h1 = normalize_helix(to_str(r.get("h1", "")))

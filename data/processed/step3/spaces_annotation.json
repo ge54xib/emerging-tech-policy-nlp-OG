@@ -1,0 +1,802 @@
+[
+  {
+    "doc_id": "IRL_2023_Quantum 2030",
+    "paragraph_id": 65,
+    "sentence_id": 2,
+    "sentence": "SFI has been part of the consortia of EU funding agencies QuantERA and QuantERA II since 2015.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "JPN_2024_Promotion Measures for the Development of Quantum Industries",
+    "paragraph_id": 13,
+    "sentence_id": 5,
+    "sentence": "- ✓\nIn response to these developments, activity is intensifying among institutions to explore new international collaborations.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 70,
+    "sentence_id": 6,
+    "sentence": "At the same time with the development of quantum technology in Finland, encryption technology capabilities must also be strengthened more extensively than in cyber security companies only, in different industries and in other\norganisations using encryption solutions.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 76,
+    "sentence_id": 5,
+    "sentence": "Due to limited resources, cooperation will be intensified especially with like-minded countries who share Finland’s key values and interests.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CZE_2025_National Strategy for Quantum Technologies",
+    "paragraph_id": 38,
+    "sentence_id": 127,
+    "sentence": "The main objective is cooperation within the EU, NATO, the European area, and with countries around the world that share the same democratic values.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 125,
+    "sentence_id": 11,
+    "sentence": "Many of them were involved in the development of this agenda: ABN AMRO, Shell, Aramco and the Ministry of Defence were represented in the consultation group, for example, while organizations from the health care sector, the water sector and the security domain attended the open day organized to gather input for the agenda.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2023_Quantum Technologies Conceptual Framework Programme",
+    "paragraph_id": 91,
+    "sentence_id": 4,
+    "sentence": "The Cyber Security Strategy for Germany and the cybersecurity strategies of the Federal States complement each other and thus intensify federal cooperation.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "IRL_2023_Quantum 2030",
+    "paragraph_id": 24,
+    "sentence_id": 11,
+    "sentence": "Quantum technologies are now major research topics for IBM, Google, Microsoft, Intel, Honeywell and other technology giants.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "USA_2022_QUANTUM INFORMATION SCIENCE AND TECHNOLOGY WORKFORCE DEVELOPMENT NATIONAL STRATEGIC PLAN",
+    "paragraph_id": 42,
+    "sentence_id": 15,
+    "sentence": "Whether these newly developed programs will meet workforce needs is still an open question, which is partially complicated by continued uncertainty as to what constitutes a QIST qualified worker.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CZE_2025_National Strategy for Quantum Technologies",
+    "paragraph_id": 28,
+    "sentence_id": 55,
+    "sentence": "There are investment funds that focus, among other things, on investments in quantum technologies, such as Tensor Ventures and Presto Ventures.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 71,
+    "sentence_id": 24,
+    "sentence": "Initiative 5.1: Post-quantum privacy, a new digital right\nTo develop Spain's Digital Rights Charter, the Spanish Government has launched the Digital Rights Programme, with the aim of studying the relationship between rights and technology and drawing up proposals for digital development that respects fundamental rights, serves people and society, and improves the productivity and competitiveness of the economy.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2023_Quantum Technologies Conceptual Framework Programme",
+    "paragraph_id": 45,
+    "sentence_id": 5,
+    "sentence": "Specific examples form characterisation parameters for components for quantum communication or for ion traps for quantum computers, as well as initial approaches for quantum computer benchmarking.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "JPN_2024_Promotion Measures for the Development of Quantum Industries",
+    "paragraph_id": 62,
+    "sentence_id": 2,
+    "sentence": "Japan must secure a position to influence the direction of international standardization and proactively propose to the committee technologies, definitions/concepts, benchmarks, use cases, and other areas where Japan leads.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 24,
+    "sentence_id": 7,
+    "sentence": "All those Dutch-based institutes are working closely with universities, startups and established enterprises, such as Microsoft, Intel, ABN AMRO, Delft Circuits, Qblox, Bosch and Shell.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "USA_2018_NATIONAL STRATEGIC OVERVIEW FOR QUANTUM INFORMATION SCIENCE",
+    "paragraph_id": 65,
+    "sentence_id": 7,
+    "sentence": "The Government will focus on three strategic international efforts for QIS.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 83,
+    "sentence_id": 4,
+    "sentence": "These will be a mix of hosted hardware for end user access, state-of-the-art cloud services and well characterised stable platforms with full stack access to support developers in understanding error causality, mitigation and correction on the road towards large-scale fault tolerant machines of the future.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "DNK_2023_Strategy for Quantum Technology Part 2",
+    "paragraph_id": 11,
+    "sentence_id": 7,
+    "sentence": "Malicious actors can collect encrypted data with to the purpose of decrypting it in the future when a sufficiently powerful quantum computer has been developed.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 25,
+    "sentence_id": 21,
+    "sentence": "The education system currently produces experts for industry and higher education institutions, for example, through degree programmes in physics, mathematics, information technology and electrical engineering.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 76,
+    "sentence_id": 1,
+    "sentence": "Influencing EU-level and international regulation related to quantum technology, standardisation and the operating conditions of the sector in a way that supports the growth and development of the Finnish quantum ecosystem.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CZE_2025_National Strategy for Quantum Technologies",
+    "paragraph_id": 38,
+    "sentence_id": 173,
+    "sentence": "The measures will support alignment with the recommendations of the EU, NATO, and other international structures calling for a timely transition to post-quantum security.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 177,
+    "sentence_id": 18,
+    "sentence": "That way, the whole of Australia can understand and benefit from quantum technologies.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 155,
+    "sentence_id": 1,
+    "sentence": "These immediate actions address the challenges and opportunities identified in this strategy, by:\n- • promoting Australia as the world’s top destination for talent.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 71,
+    "sentence_id": 6,
+    "sentence": "The programme will focus on R&D intensive companies and will aim to accelerate the deployment of breakthrough technologies which can transform major industries, develop new medicines, and support the UK transition to a net zero economy.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "JPN_2024_Promotion Measures for the Development of Quantum Industries",
+    "paragraph_id": 13,
+    "sentence_id": 6,
+    "sentence": "In May 2023, an agreement in the quantum field was signed between the University of Tokyo, the University of Chicago, IBM, and Google.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 91,
+    "sentence_id": 3,
+    "sentence": "These principles provide a taxonomy to help inform stakeholders and the broader public about the areas that quantum computing will have an impact and the opportunities and challenges that arise therewith.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 106,
+    "sentence_id": 11,
+    "sentence": "The EU provides 50% of the direct funding, with the remaining 50% coming from the Member States.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 135,
+    "sentence_id": 7,
+    "sentence": "At the next meeting on March 11, 2025, the working group discussed the measures and content of the strategy, addressed open issues, and proposed the necessary solutions.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 11,
+    "sentence_id": 13,
+    "sentence": "We aspire not only to drive scientific and industrial progress, but also to create a robust, integrated and responsible ecosystem that ensures that the benefits of quantum technologies reach all citizens in an inclusive and equitable manner.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 65,
+    "sentence_id": 15,
+    "sentence": "Slovenian delegates in the relevant Horizon Europe program committees also represent Slovenian interests in the planning of the program and future calls for proposals, both\nthe research sphere and in companies.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 13,
+    "sentence_id": 34,
+    "sentence": "The security of communication and information systems, which protect defense data, critical infrastructure data, and classified information, is crucial for maintaining national technological sovereignty.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 117,
+    "sentence_id": 46,
+    "sentence": "Lead the way in trialling quantum technologies in the UK, establishing regulatory testbeds and sandboxes.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 28,
+    "sentence_id": 5,
+    "sentence": "Numerous players in the 'golden triangle' were involved in the formulation of this agenda, providing input through, for example, a well-attended national open day and a broad-based consultation group, whose members included representatives of the Dutch Ministry of Defence and Ministry of the Interior and Kingdom Relations.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 106,
+    "sentence_id": 3,
+    "sentence": "The Quad is harnessing critical and emerging technologies to enhance the prosperity and security of the region.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 32,
+    "sentence": "Quantum\ncryptanalysis, including the development of new quantum cryptanalysis algorithms, is an integral feature of the security analysis work and provides a direct link between QT/e and QuSoft.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CAN_2022_Canada's National Quantum Strategy",
+    "paragraph_id": 97,
+    "sentence_id": 8,
+    "sentence": "Provincial Nominee Program\n- • A jointly administered immigration program that enables provinces and territories (PT) to address their specific economic development needs while distributing the benefits of economic immigration across all regions of Canada.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 111,
+    "sentence_id": 2,
+    "sentence": "The project received an exceptionally high rating of 99% of the evaluation points and was ranked third among postdoctoral projects.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CAN_2022_Canada's National Quantum Strategy",
+    "paragraph_id": 73,
+    "sentence_id": 17,
+    "sentence": "The NQS Secretariat will also provide a focal point of contact, internal and external, to connect the ecosystem, providing information on opportunities and sources of support, and facilitating the adoption of quantum technologies by bringing together the user community and developing use cases in key sectors.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 5,
+    "sentence_id": 7,
+    "sentence": "Outstanding, world-leading research institutes such as QuTech in Delft, QuSoft in Amsterdam and QT/e in Eindhoven, excellent research groups in Leiden, Nijmegen, Groningen, Twente and Utrecht, coordinating bodies such as TNO and StartupDelta, and a range of exciting industrial partnerships and startups.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 75,
+    "sentence_id": 23,
+    "sentence": "To this end, a detailed analysis of existing facilities and regional needs will be carried out in order to encourage the creation of clusters throughout the country.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CAN_2022_Canada's National Quantum Strategy",
+    "paragraph_id": 97,
+    "sentence_id": 9,
+    "sentence": "- • Currently, PTs administer more than 80 different immigration streams targeting students, entrepreneurs and workers across all skill levels.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 84,
+    "sentence_id": 16,
+    "sentence": "This generates a market inefficiency that requires public intervention alongside the private sector in order to create economies of scale and synergies, particularly to: provide accessible advanced infrastructure that can support companies in developing prototypes and validating technological solutions; create a favorable environment to catalyze their investment in the sector; and promote public-private collaboration, fostering synergies that accelerate technological and industrial progress.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "IRL_2023_Quantum 2030",
+    "paragraph_id": 57,
+    "sentence_id": 25,
+    "sentence": "Current Chief Scientific Officer Elena Blokhina is an Associate Prof. in the School of Electrical and Electronic Engineering in UCD.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 64,
+    "sentence_id": 15,
+    "sentence": "The teaching of quantum technology has expanded to all key Finnish universities of applied sciences, and it is also included as a topic in the qualification requirements of several vocational qualifications.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 50,
+    "sentence_id": 4,
+    "sentence": "In this regard, a cryptographically secure random number generator is certainly one of the most important and security-sensitive parts of almost any cryptographic solution.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 177,
+    "sentence_id": 19,
+    "sentence": "The quantum industry will also play an important role in improving diversity and inclusion.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 159,
+    "sentence_id": 19,
+    "sentence": "Alongside those activities, QuSoft has linked up with ABN AMRO to start a project on quantum-safe banking.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 131,
+    "sentence_id": 1,
+    "sentence": "Tematys recently published market research carried out for the European Union to gauge the global market for quantum communication (particularly QKD applications) and quantum sensors, such as atomic clocks.39 The findings suggest that, in the period 2020 to 2028, the market for quantum sensors will grow from roughly 30 million euros to 210 million, while the market for atomic clocks grows from 250 million euros to 350 million and the market for quantum communications (telecom) increases from roughly 10 million euros to 300 million.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 93,
+    "sentence_id": 1,
+    "sentence": "## This Strategy seeks to create a robust, coordinated and competitive ecosystem for accessing both European and international sources of funding.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 120,
+    "sentence": "In 2019, Google and Cloudflare announced a new round of experiments with the NTRU-HRSS and SIKE algorithms, again co-developed by Radboud University.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 104,
+    "sentence": "University of Twente In Twente, quantum technology is being developed and studied by the Quantum Transport in Matter (QTM) team, the Complex Photonic Systems (COPS) team and the Laser Physics and Nonlinear Optics (LPNO) team.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 72,
+    "sentence_id": 19,
+    "sentence": "The ecosystem related to business cooperation has expanded to new verticals and creates new applications.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 70,
+    "sentence_id": 1,
+    "sentence": "Ensure that the infrastructure, data connections and data resources essential for the critical functions of society are protected and made sustainable by means of the deployment of post-quantum cryptography (PQC) methods and, where applicable, solutions based on quantum key distribution (QKD) technologies, that the infrastructure – telecommunications connections and data resources – essential to society’s critical functions have been protected and made resistant to the threat posed by quantum computing, both on the public and private sectors.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 106,
+    "sentence_id": 16,
+    "sentence": "The fund encourages cooperation and the expansion of the defense industry network, which has a significant impact on its autonomy and supply chain flexibility.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 143,
+    "sentence_id": 9,
+    "sentence": "A start has already been made, with a publication40 on the quantum internet's impact on society by the Quantum Vision team at Delft University of Technology.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 51,
+    "sentence_id": 2,
+    "sentence": "There are already at least 160 companies active in the UK’s quantum sector,30 (<>)and our quantum companies have attracted more disclosed private equity investment than any other European country, second only to the US globally.31 (<>)The UK quantum ecosystem is comprised primarily of SMEs which operate in specific areas of expertise.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 97,
+    "sentence_id": 1,
+    "sentence": "FIGURE 12\nRepresentation of international public funding\nFonte: Osservatorio Quantum Computing& Communication del Politecnico di Milano\nThe growth of the QT industrial sector in Italy, generated thanks to the boost provided by NRRP funds, is based on solid foundations7 (<>).",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CZE_2025_National Strategy for Quantum Technologies",
+    "paragraph_id": 6,
+    "sentence_id": 7,
+    "sentence": "An important goal of the National Strategy for Quantum Technologies is to ensure support for the development of quantum technologies so that Czechia can follow up on the European Declaration on Quantum Technologies1 and Regulation (EU) 2023/1781 of the European Parliament and of the Council of 13 September 2023 establishing a framework for measures to strengthen the European semiconductor ecosystem and amending Regulation (EU) 2021/694 (Chips Act)2 , and kept pace with other upcoming European documents and global trends in quantum technologies, and cooperated on the international stage.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 94,
+    "sentence_id": 1,
+    "sentence": "There are also initiatives to coordinate, consolidate and strengthen all programmes, such as the Strategic Technologies for Europe Platform (STEP).",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 61,
+    "sentence_id": 3,
+    "sentence": "In addition, it is important to place control electronics close to quantum chips to ensure more efficient control and facilitate the expansion of quantum circuits by developing new types of control chips that operate at low temperatures, thereby improving the speed and efficiency of qubit readout.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 110,
+    "sentence": "On the basis of that breakthrough, the university linked up with LioniX International to form a company called QuiX, with the aim of building the world's biggest quantum photonic processor.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 85,
+    "sentence_id": 10,
+    "sentence": "KIT has formed an alliance with the universities of Basel, Freiburg and Strasbourg to found the “European Campus EUCOR”, where a pool of interdisciplinary competences in the field of quantum technology is to be established.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 153,
+    "sentence_id": 19,
+    "sentence": "This will:\n- • bring new ideas and insights\n- • reduce bias in the system\n- • ensure we’re reflecting the views of Australia’s diverse society\n- • be essential to reaching the government’s technology jobs target.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 9,
+    "sentence_id": 42,
+    "sentence": "In the area of talent and skills, the document notes a shortage of suitably qualified people, such as quantum software engineers, which could jeopardize the transfer of QT into practice.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "JPN_2022_Vision of Quantum Future Society",
+    "paragraph_id": 61,
+    "sentence_id": 27,
+    "sentence": "✓ Currently, information on the activities of the Quantum Innovation Hub (QIH) and the Quantum Technology New Industry Creation Council (Q-STAR), as well as educational programs provided by related organizations, is disseminated through individual websites and other channels.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 24,
+    "sentence_id": 6,
+    "sentence": "- • Encouraging the establishment of quantum start-ups, promoting commercialisation (linking with the economy, presentation days, information) and obtaining financial resources (grants, bank loans, bank guarantees).",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 64,
+    "sentence_id": 7,
+    "sentence": "Quantum Competence Centre\nMeasure\n2027 milestone\n2030 milestone\nStrengthening quantum technology competence in basic, degree and postgraduate education in different competence areas (physics, mathematics, chemical engineering, materials sciences, ICT, semiconductor technology, electronics, micromechanics and nanomechanics, process technology, etc.)",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 200,
+    "sentence_id": 2,
+    "sentence": "✓ Technology transfer\n- - Number of patents filed and licenses activated in QT;\n- - Number of active public-private collaborations;\n- - Number of deep-tech startups activated or accelerated.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 87,
+    "sentence": "Under the supervision of TBM and in collaboration with QuTech, Delft University of Technology published a magazine in June describing the social impact of the quantum internet.47\nLeiden University In Leiden, research into quantum applications is being done on the aQa (applied Quantum algorithms) platform, a forum for collaboration between the Leiden Institute of Physics (LION) and the Leiden Institute of Advanced Computer Science (LIACS).",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 79,
+    "sentence_id": 4,
+    "sentence": "Through the two programmes “Future Information Technology” (FIT) and “Supercomputing and Big Data”, the FZJ, HZB and KIT are jointly researching system and infrastructure oriented concepts for quantum information processing, which will drive forward the long-term development of quantum computing technologies from basic research all the way to applications.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 76,
+    "sentence_id": 2,
+    "sentence": "The aim of the influence is for Finnish actors to integrate into international markets and develop mutually beneficial cooperation relationships between actors in like-minded countries.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CAN_2022_Canada's National Quantum Strategy",
+    "paragraph_id": 25,
+    "sentence_id": 5,
+    "sentence": "Early sectors of focus could include digital security, banking and advanced manufacturing.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 102,
+    "sentence_id": 22,
+    "sentence": "As part of the Horizon\n2020 programme, the EU is currently funding the European projects “PQCrypto” – which numbers the BSI among its advisory board members – and “SAFE-crypto”.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 91,
+    "sentence_id": 1,
+    "sentence": "The statutory mandate of the Physikalisch-Technische Bundesanstalt (PTB), Germany’s national metrology institute, includes traceable measurements and providing services, including in the field of quantum technology.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 62,
+    "sentence_id": 3,
+    "sentence": "The experimental branch of the MPI for Gravitational Physics in Hanover was founded in 1993, followed in 1994 by the Dresden MPI for the Physics of Complex Systems and then in 2009 the Erlangen MPI for the Science of Light.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "JPN_2022_Vision of Quantum Future Society",
+    "paragraph_id": 61,
+    "sentence_id": 11,
+    "sentence": "- ✓ Therefore, the government will actively promote and support international exchange and cooperation within industry, centered on the Quantum Technology-based New Industry Creation Council (Q-STAR), utilizing multilateral cooperation platforms as necessary.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 8,
+    "sentence_id": 13,
+    "sentence": "Quantum Annealing – A quantum computing algorithm that employs an adiabatic quantum computer for optimization problems.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 85,
+    "sentence": "Finally, the Department of the Philosophy and Ethics of Technology within the Faculty of Technology, Control and Management (TBM) is researching the social impact and acceptance of quantum technology.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 159,
+    "sentence_id": 18,
+    "sentence": "QuSoft also works with ATOS on quantum programming workshops.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2018_Quantum technologies – from basic research to market",
+    "paragraph_id": 64,
+    "sentence_id": 9,
+    "sentence": "The central initiative for exploiting quantum sensors takes the form of a focus project involving the three Freiburg institutes, IAF, IPM and IWM.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 74,
+    "sentence_id": 11,
+    "sentence": "Investment grants or tax reliefs encourage domestic and foreign companies to make high-value added industrial investments.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "FIN_2025_Finland’s Quantum Technology Strategy 2025-2035",
+    "paragraph_id": 74,
+    "sentence_id": 8,
+    "sentence": "Tesi acts as a minority investor and it also aims to channel private and EU funding to Finnish companies and develop the Finnish fund field to a larger size so that Finnish management companies can scale deep technology companies to a larger scale in the future.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "CAN_2022_Canada's National Quantum Strategy",
+    "paragraph_id": 93,
+    "sentence_id": 1,
+    "sentence": "Talent will be supported through programming at NSERC and Mitacs:\n- • ($5.4 million over six years)\nNSERC CREATE grants program\n- • ($40 million over six years)\nMitacs",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 106,
+    "sentence_id": 7,
+    "sentence": "Other calls for proposals in the field of research and innovation for the design and production of electronic components and systems in Europe have also been published, but these are not part of the Chips for Europe initiative.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "USA_2018_NATIONAL STRATEGIC OVERVIEW FOR QUANTUM INFORMATION SCIENCE",
+    "paragraph_id": 47,
+    "sentence_id": 13,
+    "sentence": "Solving Grand Challenges and realizing the potential of QIS will depend on employing effective models of coordination and collaboration to tap the unique skills and perspectives from Federal agencies, industry, and academia, and to create and maintain a dialogue between quantum-focused researchers across disciplines.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2023_Quantum Technologies Conceptual Framework Programme",
+    "paragraph_id": 108,
+    "sentence_id": 5,
+    "sentence": "Developments in quantum computing for the application of solutions derived from mathematical equations, used to describe processes in the atmosphere, is therefore both very sensible and imperative.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "IRL_2023_Quantum 2030",
+    "paragraph_id": 65,
+    "sentence_id": 3,
+    "sentence": "QuantERA and QuantERA II have provided financial support both to basic science underpinning quantum technologies and to applications within the ERANET (European Research Area Network) Cofund programme of the European Commission.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ESP_2025_Strategy of Quantum Technologies of Spain",
+    "paragraph_id": 94,
+    "sentence_id": 9,
+    "sentence": "European Investment Bank (EIB)\nSpecific funding for strategic innovation projects, including those involving quantum technologies.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 65,
+    "sentence_id": 47,
+    "sentence": "IMPLEMENTED\n2021–2027\nEU\n(NCP tasks for SI under the NCP Horizon Europe implement s SPIRIT)\nOpportunities of the European Institute of Innovation and\nTechnology (EIT)\nThe EIT offers numerous opportunities for Slovenian companies and innovators, including access to funding, educational programs, networking, and support for the development and commercialization of innovations.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  },
+  {
+    "doc_id": "SVN_2025_Strategy for the Development of Quantum Technologies",
+    "paragraph_id": 106,
+    "sentence_id": 9,
+    "sentence": "IMPLEMENTATION\n2021–2027\nEU (NKT tasks for\nSI\nare carried out by the\nMDP)\nName of instrument\nDescription of instrument\nStatus\nDuration\nResponsib le body\nOpportunities for Slovenian applicants and companies under the Connecting Europe Facility\nThe purpose of the Connecting Europe Facility (CEF) is to accelerate investment in trans-European networks in the transport, energy, and telecommunications sectors, which will facilitate cross-border connections, promote greater economic, social, and territorial cohesion, and contribute to greater competitiveness.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 211,
+    "sentence_id": 4,
+    "sentence": "An efficient governance structure should:\n- ✓ Coordinate public policies in the field, also in light of European initiatives, in order to develop national technological capabilities through support for research and innovation;\n- ✓ Ensure coordination with existing structures and initiatives;\n- ✓ Monitor the implementation of the national strategy and prepare an update at least every three years;\n- ✓ Ensure that research and innovation support and strengthen national security by contributing to the identification, assessment, and management of emerging risks;\n- ✓ Provide a platform for discussions and negotiations of funding and investments to strengthen research, development and commercialization activities in the QT sector;\n- ✓ Ensure a fair, transparent and expeditious distribution of public funding, also considering the importance of rapid and effective interventions and actions aimed at quickly reducing the gap with peer countries;\n- ✓ Promoting industrial competitiveness;\n- ✓\nSafeguard intellectual property rights;\n- ✓ Ensure responsible and safe conduct of research and development of quantum science and technology;\n- ✓ Ensure gender balance and support diversity and inclusion policies;\n- ✓ Support and promote the training and mobility of a diverse and skilled workforce in Italy and the EU to stimulate innovation and growth, including by attracting and retaining talent and promoting education and training in science and QT.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GBR_2023_National Quantum Strategy",
+    "paragraph_id": 69,
+    "sentence_id": 10,
+    "sentence": "We continue to engage closely with industry stakeholders to develop the most effective policies to support this objective.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 155,
+    "sentence_id": 7,
+    "sentence": "Case study: Inspiring students\nAs part of the (<https://education.nsw.gov.au/teaching-and-learning/curriculum/stem/stem-2022-on-demand>)STEM 2022 on demand series, Sydney Quantum Academy (SQA) and the NSW Department of Education created a video showing teachers how to light a path to a quantum career for their students.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 125,
+    "sentence_id": 7,
+    "sentence": "The NRF will provide finance (including loans, guarantees and equity) to drive investments that add value and develop capability in 7 priority areas.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "ITA_2025_ITALIAN STRATEGY FOR QUANTUM TECHNOLOGIES",
+    "paragraph_id": 71,
+    "sentence_id": 1,
+    "sentence": "Standardization of QTs is essential to structure and accelerate their market adoption, ensuring reliability, consistency and interoperability with existing infrastructure, systems, and components.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 157,
+    "sentence_id": 1,
+    "sentence": "Microsoft's announcement of plans to set up its own lab on the Delft campus has led to establishment of the Q-Campus44 , an initiative intended to extend the local QuTech ecosystem with companies, startups and shared facilities.",
+    "nli_predicted_space": "innovation_space",
+    "space": ""
+  },
+  {
+    "doc_id": "GER_2023_Quantum Technologies Conceptual Framework Programme",
+    "paragraph_id": 98,
+    "sentence_id": 5,
+    "sentence": "Within the framework of the cyber agency’s current strategy (2022-2025), research projects to promote cyber security in the field of quantum technologies will also be tendered.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 59,
+    "sentence_id": 4,
+    "sentence": "Major tech corporations, such as IBM and Google, are focusing on superconducting qubits and have come as far as making an initial test version of a quantum computer available via the cloud, complete with a programming language.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "NLD_2019_NATIONAL AGENDA FOR QUANTUM TECHNOLOGY",
+    "paragraph_id": 161,
+    "sentence_id": 60,
+    "sentence": "TNO's Quantum Technology Expertise Group is fully focused on quantum technology.",
+    "nli_predicted_space": "knowledge_space",
+    "space": ""
+  },
+  {
+    "doc_id": "AUS_2023_National Quantum Strategy",
+    "paragraph_id": 164,
+    "sentence_id": 7,
+    "sentence": "It also ensures our approach to technologies aligns with our values.",
+    "nli_predicted_space": "consensus_space",
+    "space": ""
+  },
+  {
+    "doc_id": "IRL_2023_Quantum 2030",
+    "paragraph_id": 24,
+    "sentence_id": 7,
+    "sentence": "The opportunities and challenges offered by quantum technologies require a strong national strategy and action plan similar to those that have been developed in the European Union (EU) and other countries.9 The global public investment in these programmes is estimated to amount to almost €30 billion as of Q1 2022.10 Major investors globally include China, Germany, France, India, the United States of America (USA), the United Kingdom (UK) and Canada.",
+    "nli_predicted_space": "public_space",
+    "space": ""
+  }
+]

@@ -403,7 +403,6 @@ def run() -> None:
         config.FILE_PARAGRAPHS.open("a", encoding="utf-8") as paragraphs_out,
         config.FILE_ALIGNMENT.open("a", encoding="utf-8") as alignment_out,
         config.FILE_COOCCURRENCE.open("a", encoding="utf-8") as coocc_out,
-        config.STEP3_RELATIONS_PATH.open("a", encoding="utf-8") as relations_out,
     ):
         for doc_name in tqdm(sorted(new_texts), desc="NLI Relation Extraction"):
             text = new_texts[doc_name]
@@ -556,6 +555,7 @@ def run() -> None:
                         "doc_id": doc_name,
                         "paragraph_id": para_id,
                         "sentence_id": sentence_id,
+                        "sent_text": sent_text,
                         "country": country,
                         "year": year,
                         "entity_id_1": left["entity_id"],
@@ -566,6 +566,8 @@ def run() -> None:
                             "entity": left["entity"],
                             "helix": h1,
                             "actor_level": left["actor_level"],
+                            "mention_start_char": left["mention_start_char"],
+                            "mention_end_char": left["mention_end_char"],
                         },
                         "entity_id_2": right["entity_id"],
                         "entity_2": right["entity"],
@@ -575,6 +577,8 @@ def run() -> None:
                             "entity": right["entity"],
                             "helix": h2,
                             "actor_level": right["actor_level"],
+                            "mention_start_char": right["mention_start_char"],
+                            "mention_end_char": right["mention_end_char"],
                         },
                         "pair": pair,
                         "relation_type": relation_type,
@@ -587,29 +591,9 @@ def run() -> None:
                     coocc_out.write(json.dumps(coocc_row, ensure_ascii=False) + "\n")
                     total_coocc_rows += 1
 
-                    relations_row = {
-                        "doc_id": doc_name,
-                        "subject": left["entity"],
-                        "relation": relation_type,
-                        "confidence": confidence,
-                        "object": right["entity"],
-                        "paragraph_id": para_id,
-                        "sentence_id": sentence_id,
-                        "subject_entity_id": left["entity_id"],
-                        "object_entity_id": right["entity_id"],
-                        "subject_primary_sphere": h1,
-                        "object_primary_sphere": h2,
-                        "subject_actor_level": left["actor_level"],
-                        "object_actor_level": right["actor_level"],
-                        "subject_entity": left,
-                        "object_entity": right,
-                    }
-                    relations_out.write(json.dumps(relations_row, ensure_ascii=False) + "\n")
-
     print(f"[OK] Wrote paragraphs: {config.FILE_PARAGRAPHS} ({total_paragraphs} rows)")
     print(f"[OK] Wrote paragraph alignment: {config.FILE_ALIGNMENT} ({total_alignment_rows} rows)")
     print(f"[OK] Wrote helix relations: {config.FILE_COOCCURRENCE} ({total_coocc_rows} rows)")
-    print(f"[OK] Wrote mapped edges: {config.STEP3_RELATIONS_PATH} ({total_coocc_rows} rows)")
     if pair_counter:
         top = ", ".join(f"{pair}={count}" for pair, count in pair_counter.most_common(10))
         print(f"[INFO] Top helix pairs: {top}")
