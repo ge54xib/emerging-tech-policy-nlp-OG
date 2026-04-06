@@ -9,11 +9,9 @@ transformers>=4.45.0          # Flair/HuggingFace backend
 accelerate>=0.33.0            # Model acceleration
 torch>=2.2.0                  # Deep learning backend
 tqdm>=4.66.0                  # Progress bars
-glirel>=0.1.0                 # Step 3: zero-shot relation extraction
-loguru>=0.7.0                 # Runtime dependency required by glirel
-sentencepiece>=0.2.0          # Tokenizer dependency for GLiREL backbones
-tiktoken>=0.12.0              # Fallback tokenizer conversion dependency
+sentencepiece>=0.2.0          # Tokenizer dependency for NLI model
 spacy>=3.7.0                  # Step 3: sentence splitting
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 
 # --- Analysis ---
 numpy>=1.26.0
